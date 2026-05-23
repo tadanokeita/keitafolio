@@ -1,0 +1,6 @@
+{
+  "name": "動画クリエイター ポートフォリオ",
+  "description": "フリーランス動画クリエイター「長谷川慶太」のBtoB向けポートフォリオサイト",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
